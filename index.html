@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Stoat</title>
-<meta name="claude:search" content="Website for Stoat, a dirt bike mod for BeamNG.drive. Shows 23 electric and gas bikes with pictures and power, what the mod does, the keys, and a Windows launcher download that installs and updates it. Orange poster look with in-game photos.">
-<meta name="description" content="23 electric and gas dirt bikes for BeamNG.drive, with a launcher that installs and updates them for you.">
+<meta name="claude:search" content="Website for Stoat, a dirt bike mod for BeamNG.drive. Shows 23 electric and gas bikes with pictures and power, what the mod does, the keys, and one Windows download that installs the mod and keeps it updated. Orange poster look with in-game photos.">
+<meta name="description" content="23 electric and gas dirt bikes for BeamNG.drive, in one download that installs itself and stays updated.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;700&display=swap">
@@ -34,8 +34,8 @@ header>img{width:100%;height:100%;object-fit:cover;object-position:55% 40%}
 <nav><a href="#bikes">Bikes</a><a href="#features">What it does</a><a href="#install">Install</a></nav>
 <h1>Stoat</h1>
 <p>23 dirt bikes for BeamNG.drive, electric and gas, with a rider who falls off and gets back on.</p>
-<a class="get" href="StoatLauncher.exe" download>Download the launcher</a>
-<small id="ver">For Windows. It installs the mod and keeps it updated.</small>
+<a class="get" href="https://github.com/Smizly/stoat/releases/latest/download/Stoat.exe">Download Stoat</a>
+<small id="ver">For Windows. One file that installs itself and stays updated.</small>
 </div>
 <img src="img/hero.jpg" alt="A rider in orange gear sitting on the orange Stoat Trail at a dirt track, in the game">
 </header>
@@ -86,11 +86,11 @@ footer{background:var(--o);color:var(--ink)}footer .in{padding-block:32px;font-s
 <section id="install" class="in">
 <h2>Install it</h2>
 <div class="two"><div>
-<ol><li>Download the launcher and open it.</li><li>It finds BeamNG and puts the mod in for you. The mod is about 190 MB.</li><li>Press Play BeamNG and pick Stoat in the vehicle list.</li></ol>
-<a class="get" href="StoatLauncher.exe" download>Download the launcher</a>
+<ol><li>Download Stoat and open it. The mod is inside, about 190 MB.</li><li>It finds BeamNG and puts itself in.</li><li>Press Play BeamNG and pick Stoat in the vehicle list.</li></ol>
+<a class="get" href="https://github.com/Smizly/stoat/releases/latest/download/Stoat.exe">Download Stoat</a>
 </div><img src="img/launcher.jpg" loading="lazy" alt="The launcher window after installing, with a Play BeamNG button"></div>
-<details><summary>Windows says it protected my PC</summary><p>That shows up for new programs that haven't paid for a signing certificate. If you got the launcher from this page, press More info, then Run anyway.</p></details>
-<details><summary>How do updates work?</summary><p>The launcher starts with Windows, sits by the clock and looks for a new version every few hours. It waits until BeamNG is closed before it changes anything. Untick the box in the launcher to turn that off.</p></details>
+<details><summary>Windows says it protected my PC</summary><p>That shows up for new programs that haven't paid for a signing certificate. If you got Stoat from this page, press More info, then Run anyway.</p></details>
+<details><summary>How do updates work?</summary><p>Stoat has a small launcher that starts with Windows, sits by the clock and looks for a new version every few hours. It waits until BeamNG is closed before it changes anything. Untick the box in the launcher to turn that off.</p></details>
 <details><summary>I'd rather install it myself</summary><p><span id="zip">Download the mod file</span> and put it in the mods folder of your BeamNG user folder, without unzipping it. You won't get automatic updates.</p></details>
 <details><summary>How do I remove it?</summary><p>Open the launcher and press Remove the mod. It only touches its own file, never your other mods.</p></details>
 <details><summary>Which BeamNG version?</summary><p>Built and tested on 0.41. If BeamNG turns your mods off after a big update, switch Stoat back on in the game's mod manager.</p></details>
@@ -105,7 +105,7 @@ const B=[["Stoat","Light electric bikes for trails, tracks and streets.",[["trai
 document.getElementById('list').innerHTML=B.map(([h,p,l])=>`<h3>${h}</h3><p>${p}</p><div class="g">`+l.map(([f,n,hp,t])=>`<div><img src="img/b_${f}.jpg" loading="lazy" alt="${n} with rider"><b>${n}<i>${hp} hp</i></b><span>${t}</span></div>`).join('')+'</div>').join('');
 // latest.json is the same file the launcher reads
 fetch('latest.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
- document.getElementById('ver').textContent=`For Windows. Installs version ${j.mod.version} and keeps it updated.`;
+ document.getElementById('ver').textContent=`For Windows, version ${j.mod.version}. One file that installs itself and stays updated.`;
  const a=document.createElement('a');a.href=j.mod.url;a.textContent='Download the mod file';document.getElementById('zip').replaceChildren(a);
 }).catch(()=>{for(const a of document.querySelectorAll('.get')){a.removeAttribute('href');a.classList.add('off');a.textContent='Download opens at launch'}});
 }</script>

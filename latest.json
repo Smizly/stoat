@@ -9,8 +9,8 @@
  "launcher": {
   "version": "1.0.0.0",
   "url": "https://smizly.github.io/stoat/StoatLauncher.exe",
-  "size": 243200,
-  "sha256": "30e329be46c41dababb3744d6eee3fd6835bfa6a9efbc6ab03e41c07ac9d203b",
+  "size": 245248,
+  "sha256": "7db5668a52b1bc3dddddfe44394c3a36ed32c17f8104d732d8dfa454c2ee3d24",
   "notes": ""
  }
 }
