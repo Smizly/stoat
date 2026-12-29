@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Stoat</title>
+<meta name="claude:search" content="Website for Stoat, a dirt bike mod for BeamNG.drive. Shows 23 electric and gas bikes with pictures and power, what the mod does, the keys, and a Windows launcher download that installs and updates it. Orange poster look with in-game photos.">
+<meta name="description" content="23 electric and gas dirt bikes for BeamNG.drive, with a launcher that installs and updates them for you.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--o:#e8540a;--ink:#1c1815;--bg:light-dark(#fff,#1a1613);--t:light-dark(#1c1815,#f6f1e9);--soft:light-dark(#5b524a,#b9aea2);--sand:light-dark(#f1e6d3,#2a231d);--link:light-dark(#a33a04,#ff8d4f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.55 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,48px)}h3{font-size:26px;font-weight:700}p{margin:0;max-width:64ch}
+img{display:block;max-width:100%}a{color:var(--link)}
+.in{max-width:1240px;margin:auto;padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.get{display:inline-block;background:var(--ink);color:#fff;font:700 19px/1.2 Barlow,sans-serif;padding:16px 26px;text-decoration:none}
+.get:hover{background:#3b322b}:focus-visible{outline:3px solid var(--link);outline-offset:3px}.off{opacity:.75;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+header{background:var(--o);color:var(--ink);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(680px,88vh)}
+header>div{padding:24px max(28px,3vw) 40px max(5vw,16px);display:flex;flex-direction:column;gap:20px}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:auto}nav a{color:var(--ink);font-weight:700;text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(76px,11vw,148px);line-height:.88}header p{font-size:20px;font-weight:500;line-height:1.4;max-width:30ch}
+header .get{align-self:start}header small{font-size:15px;font-weight:500}
+header>img{width:100%;height:100%;object-fit:cover;object-position:55% 40%}
+@media(max-width:640px){header{display:flex;flex-direction:column-reverse;min-height:0}header>img{height:52vh;object-position:52% 30%}header>div{padding-top:14px}nav{margin-bottom:6px}}
+</style>
+<header>
+<div>
+<nav><a href="#bikes">Bikes</a><a href="#features">What it does</a><a href="#install">Install</a></nav>
+<h1>Stoat</h1>
+<p>23 dirt bikes for BeamNG.drive, electric and gas, with a rider who falls off and gets back on.</p>
+<a class="get" href="StoatLauncher.exe" download>Download the launcher</a>
+<small id="ver">For Windows. It installs the mod and keeps it updated.</small>
+</div>
+<img src="img/hero.jpg" alt="A rider in orange gear sitting on the orange Stoat Trail at a dirt track, in the game">
+</header>
+
+<style>
+#bikes h3{margin:44px 0 6px}#bikes h3+p{color:var(--soft);margin-bottom:16px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px 16px}
+.g img{width:100%;aspect-ratio:500/281;object-fit:cover}
+.g b{display:flex;justify-content:space-between;gap:10px;margin-top:8px;line-height:1.25}.g i{font-style:normal;color:var(--link);white-space:nowrap}
+.g span{display:block;font-size:15px;line-height:1.4;color:var(--soft);margin-top:3px}
+@media(max-width:520px){.g{grid-template-columns:1fr 1fr;gap:18px 12px}.g b{display:block}.g i{display:block}}
+</style>
+<main>
+<section id="bikes" class="in"><h2>Pick a bike</h2><div id="list"></div></section>
+
+<style>
+#features{background:var(--sand)}.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px;margin-top:28px}
+.f figure{margin:0}.f img{width:100%;aspect-ratio:3/2;object-fit:cover}.f h3{margin:14px 0 4px}.f .w{grid-column:1/-1}.f .w img{aspect-ratio:21/9;object-position:50% 72%}
+.m{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;margin-top:44px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:16px 0 0;align-items:center}dd{margin:0}
+kbd{font:700 16px Barlow,sans-serif;background:var(--ink);color:#fff;padding:5px 12px;display:inline-block}
+@media(max-width:640px){.f{grid-template-columns:minmax(0,1fr)}.f .w img{aspect-ratio:3/2}}
+</style>
+<section id="features"><div class="in">
+<h2>What it does</h2>
+<div class="f">
+<figure><img src="img/getup.jpg" loading="lazy" alt="Rider getting up off the road next to a red gas bike lying on its side"><h3>Crash, get up, ride on</h3><p>The rider is a full ragdoll. After a small crash, press U and he stands up, lifts the bike and climbs back on. What broke off stays off. After a big one, he stays down.</p></figure>
+<figure><img src="img/gas.jpg" loading="lazy" alt="Rider on a CRZ300R gas bike at a dirt track"><h3>Gas engines that wear out</h3><p>Seven gas bikes, two-stroke and four-stroke. They heat up, wear, misfire and blow up. The Cutaway shows the piston, valves and gears moving.</p></figure>
+<figure class="w"><img src="img/cam.jpg" loading="lazy" alt="First person view over the handlebars of a gas bike on dirt"><h3>First person with hands on the bars</h3><p>The throttle and levers move as you use them. A stabilization slider takes the bumps out of the camera, from 0 to 100 percent.</p></figure>
+</div>
+<div class="m">
+<div><h3>Parts for every bike</h3><p>Motors, controllers, engines, exhausts, brakes, suspension, wheels and tires, in the normal BeamNG parts menu.</p></div>
+<div><h3>Simple models slider</h3><p>Bikes and rider lose more detail at each step, for slower computers or a full server.</p></div>
+<div><h3>Mud, scratches and damage</h3><p>Dirt builds up as you ride. Hard hits bend parts, snap them off or stop them working.</p></div>
+</div>
+<h3 style="margin-top:44px">Keys to know</h3>
+<dl><dt><kbd>Left Shift</kbd></dt><dd>Lean back for a wheelie</dd><dt><kbd>Left Ctrl</kbd></dt><dd>Lean forward</dd><dt><kbd>K</kbd></dt><dd>Wheelie control on or off</dd><dt><kbd>O</kbd></dt><dd>Next power mode (Stoat Varz)</dd><dt><kbd>U</kbd></dt><dd>Get back on</dd></dl>
+</div></section>
+
+<style>
+#install .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);margin-top:26px;align-items:start}
+ol{margin:0 0 26px;padding-left:1.3em;display:grid;gap:12px}ol li::marker{font-weight:700;color:var(--link)}
+#install .get{background:var(--o);color:var(--ink)}details{border-top:1px solid color-mix(in srgb,var(--t) 22%,transparent);padding:4px 0}details:first-of-type{margin-top:40px}
+summary{font-weight:700;cursor:pointer;padding:12px 0}details p{padding-bottom:14px}
+@media(max-width:720px){#install .two{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--o);color:var(--ink)}footer .in{padding-block:32px;font-size:15px;font-weight:500}footer a{color:var(--ink)}
+</style>
+<section id="install" class="in">
+<h2>Install it</h2>
+<div class="two"><div>
+<ol><li>Download the launcher and open it.</li><li>It finds BeamNG and puts the mod in for you. The mod is about 190 MB.</li><li>Press Play BeamNG and pick Stoat in the vehicle list.</li></ol>
+<a class="get" href="StoatLauncher.exe" download>Download the launcher</a>
+</div><img src="img/launcher.jpg" loading="lazy" alt="The launcher window after installing, with a Play BeamNG button"></div>
+<details><summary>Windows says it protected my PC</summary><p>That shows up for new programs that haven't paid for a signing certificate. If you got the launcher from this page, press More info, then Run anyway.</p></details>
+<details><summary>How do updates work?</summary><p>The launcher starts with Windows, sits by the clock and looks for a new version every few hours. It waits until BeamNG is closed before it changes anything. Untick the box in the launcher to turn that off.</p></details>
+<details><summary>I'd rather install it myself</summary><p><span id="zip">Download the mod file</span> and put it in the mods folder of your BeamNG user folder, without unzipping it. You won't get automatic updates.</p></details>
+<details><summary>How do I remove it?</summary><p>Open the launcher and press Remove the mod. It only touches its own file, never your other mods.</p></details>
+<details><summary>Which BeamNG version?</summary><p>Built and tested on 0.41. If BeamNG turns your mods off after a big update, switch Stoat back on in the game's mod manager.</p></details>
+</section>
+</main>
+<footer><div class="in">Bike models and mod by smizly. Stoat is a free fan-made mod. It isn't made or endorsed by BeamNG or any motorcycle company.</div></footer>
+<script>{
+const B=[["Stoat","Light electric bikes for trails, tracks and streets.",[["trail","Trail",13,"All-rounder on knobby tires. Lean back and hold the throttle to wheelie."],["enduro","Enduro",13,"Soft, tall suspension and short gearing for rough climbs."],["race","Motocross Race",32,"Stiffer suspension, soft tires, no headlight."],["raw","Raw",32,"Race motor with no wheelie help. Balance it yourself."],["supermoto","Supermoto",32,"Low and stiff on 17 inch slicks. Leans the furthest."],["street","Street",13,"Street tires, mirrors and lights. Calm and easy."],["stunt","Stunt",32,"Very short gearing, crash cage and stunt pegs."]]],
+["Stoat Varz","The big electric ones, with power modes.",[["varg_alpha","Varz SM Alpha",80,"Full power on slicks."],["varg_standard","Varz SM Standard",60,"Road tires. The easiest one to get on with."],["varg_dirt","Varz SM Dirt",80,"Softer, with off-road rubber."],["varg_stunt","Varz SM Stunt",80,"Pin it from a stop and it flips over backwards."],["mx80","Varz MX",80,"Motocross wheels, 21 and 19 inch."]]],
+["CRZ gas bikes","Real gears, real heat, real blow-ups.",[["crf_stock","CRZ250R Stock",42,"The way it leaves the crate. Shift near 13,000 rpm."],["crf_race","CRZ250R Supercross",46,"Stiffer, with more engine for jumps and whoops."],["crf_trail","CRZ250R Trail",39,"Plush, with strong low-end pull."],["crf_300","CRZ300R Nitrous",46,"Big-bore engine, 6-speed and a nitrous shot."],["crf_2t250","CRZ250 Two-Stroke",42,"Light, smoky, and it all arrives at once."],["crf_2t125","CRZ125 Two-Stroke",42,"Nothing down low, then it screams."],["crf_cutaway","CRZ250R Cutaway",42,"Cases cut open so you can watch it run."]]],
+["Small electrics","Slim, light and quick to turn.",[["bee_hp","Ultra Zee 21 kW",28,"Lifts the front wheel easily."],["bee_stock","Ultra Zee 12.5 kW",17,"Handguards and a skid plate."],["zurron","Zurron",13,"Slim aluminum frame on knobby tires."],["x3","Z3 Supermoto",13,"Street supermoto on 17 inch tires."]]]];
+document.getElementById('list').innerHTML=B.map(([h,p,l])=>`<h3>${h}</h3><p>${p}</p><div class="g">`+l.map(([f,n,hp,t])=>`<div><img src="img/b_${f}.jpg" loading="lazy" alt="${n} with rider"><b>${n}<i>${hp} hp</i></b><span>${t}</span></div>`).join('')+'</div>').join('');
+// latest.json is the same file the launcher reads
+fetch('latest.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+ document.getElementById('ver').textContent=`For Windows. Installs version ${j.mod.version} and keeps it updated.`;
+ const a=document.createElement('a');a.href=j.mod.url;a.textContent='Download the mod file';document.getElementById('zip').replaceChildren(a);
+}).catch(()=>{for(const a of document.querySelectorAll('.get')){a.removeAttribute('href');a.classList.add('off');a.textContent='Download opens at launch'}});
+}</script>
+</body></html>

@@ -1,0 +1,16 @@
+{
+ "mod": {
+  "version": "1.0",
+  "url": "https://github.com/Smizly/stoat/releases/download/v1.0/stoat_emoto.zip",
+  "size": 200278212,
+  "sha256": "f155bda872150ff25e520f721aa9ce558d814429e0d8db7887782bee19eb3aba",
+  "notes": ""
+ },
+ "launcher": {
+  "version": "1.0.0.0",
+  "url": "https://smizly.github.io/stoat/StoatLauncher.exe",
+  "size": 243200,
+  "sha256": "30e329be46c41dababb3744d6eee3fd6835bfa6a9efbc6ab03e41c07ac9d203b",
+  "notes": ""
+ }
+}
