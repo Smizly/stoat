@@ -1,33 +1,39 @@
 {
  "mod": {
-  "version": "1.5",
-  "size": 200283268,
-  "sha256": "c46cc60798893d48164800f209cbbc869b840be4923f1a6d789f8811b54fcdc9",
-  "notes": "Version number update. Nothing else changed.",
+  "version": "1.6",
+  "size": 206841977,
+  "sha256": "e5fc7e8d49cc5ac422c318b2c91adff4ddf8bbe030a3ff869cb18b5711047493",
+  "notes": "New drag bike. Ultra Zee reworked with a real running chain and moving suspension. New upgrades and tuning sliders on every bike.",
   "steps": [
    {
     "from": "90884b1c65abd36fc43757b5c4c2be8ef4d1a9372c4f9e437510694971bd2ec3",
-    "url": "updates/1.1-to-1.5.bin",
-    "size": 369846,
-    "sha256": "bbb92cd53843f2f58e2a17e569581d7aa91663144dbaa59c7fceb4d56455290b"
+    "url": "updates/1.1-to-1.6.bin",
+    "size": 13000868,
+    "sha256": "c245edc12f88ef047f2f54be90a09b6a05ac8b86a62213f9abb8c4d3cdfa5aea"
    },
    {
     "from": "e1b2d72ceedd0069fb8def8ae9246387c9185f1d86980e7a387513f22281cebc",
-    "url": "updates/1.2-to-1.5.bin",
-    "size": 255886,
-    "sha256": "7b3d40280afcf62366fa13f0f6187bc165dfc187a8e93bf4759752dd967f9d06"
+    "url": "updates/1.2-to-1.6.bin",
+    "size": 12886908,
+    "sha256": "5ce1f885288de3bf7e42614548bf3101977210c6e853e7e504935cb6dafce45b"
    },
    {
     "from": "48fd9f9dcaede0308cb479136f2235eb4843b59360427e2e449a9716fd25b85e",
-    "url": "updates/1.3-to-1.5.bin",
-    "size": 255588,
-    "sha256": "ba26e847673d70503981318d04c4ab528d09f159aadeefa8fd3972fea924c616"
+    "url": "updates/1.3-to-1.6.bin",
+    "size": 12886610,
+    "sha256": "5ad6f7ee13394d3b9c9a6e4ba6bedef069c092c3b5adc3e24cbdf49ed2134cfd"
    },
    {
     "from": "3e2ac56593099209e13c041979328749ac291d7439ec0167cd9e39ef758dbec5",
-    "url": "updates/1.4-to-1.5.bin",
-    "size": 121840,
-    "sha256": "a1a0852467d11c90d10cdd820a1d434224279706180c47a61e50635231df2068"
+    "url": "updates/1.4-to-1.6.bin",
+    "size": 12883089,
+    "sha256": "c9ededffbeea3b78b9a6d5c86366462be42270f6e72350522d743697adf2091f"
+   },
+   {
+    "from": "c46cc60798893d48164800f209cbbc869b840be4923f1a6d789f8811b54fcdc9",
+    "url": "updates/1.5-to-1.6.bin",
+    "size": 12883089,
+    "sha256": "0aecb555ee1f88061a06248ac0d50cda581dfcab9ebcb189675ad755370c0afc"
    }
   ]
  },
