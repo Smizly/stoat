@@ -1,27 +1,33 @@
 {
  "mod": {
-  "version": "1.4",
-  "size": 200283258,
-  "sha256": "3e2ac56593099209e13c041979328749ac291d7439ec0167cd9e39ef758dbec5",
-  "notes": "The back wheel no longer shakes and bends in turns, on every bike.",
+  "version": "1.5",
+  "size": 200283268,
+  "sha256": "c46cc60798893d48164800f209cbbc869b840be4923f1a6d789f8811b54fcdc9",
+  "notes": "Version number update. Nothing else changed.",
   "steps": [
    {
     "from": "90884b1c65abd36fc43757b5c4c2be8ef4d1a9372c4f9e437510694971bd2ec3",
-    "url": "updates/1.1-to-1.4.bin",
-    "size": 369734,
-    "sha256": "785e0243da294f385a2b527263a5ecf33ce9955cd3b3c269a2ce4631cd05fc8b"
+    "url": "updates/1.1-to-1.5.bin",
+    "size": 369846,
+    "sha256": "bbb92cd53843f2f58e2a17e569581d7aa91663144dbaa59c7fceb4d56455290b"
    },
    {
     "from": "e1b2d72ceedd0069fb8def8ae9246387c9185f1d86980e7a387513f22281cebc",
-    "url": "updates/1.2-to-1.4.bin",
-    "size": 255774,
-    "sha256": "af62cd327e52e4835b34246566d692e754f267dbc633e3841f4447ebad161b2f"
+    "url": "updates/1.2-to-1.5.bin",
+    "size": 255886,
+    "sha256": "7b3d40280afcf62366fa13f0f6187bc165dfc187a8e93bf4759752dd967f9d06"
    },
    {
     "from": "48fd9f9dcaede0308cb479136f2235eb4843b59360427e2e449a9716fd25b85e",
-    "url": "updates/1.3-to-1.4.bin",
-    "size": 255476,
-    "sha256": "54ec3ca55d16c1fa1c3705699a3341a639ec0b8bbaf415f4b00e7a23db019ee5"
+    "url": "updates/1.3-to-1.5.bin",
+    "size": 255588,
+    "sha256": "ba26e847673d70503981318d04c4ab528d09f159aadeefa8fd3972fea924c616"
+   },
+   {
+    "from": "3e2ac56593099209e13c041979328749ac291d7439ec0167cd9e39ef758dbec5",
+    "url": "updates/1.4-to-1.5.bin",
+    "size": 121840,
+    "sha256": "a1a0852467d11c90d10cdd820a1d434224279706180c47a61e50635231df2068"
    }
   ]
  },
