@@ -1,21 +1,27 @@
 {
  "mod": {
-  "version": "1.3",
-  "size": 200282127,
-  "sha256": "48fd9f9dcaede0308cb479136f2235eb4843b59360427e2e449a9716fd25b85e",
-  "notes": "The front wheel swings like a real one when you swerve in a wheelie. Varz SM Standard power modes fixed.",
+  "version": "1.4",
+  "size": 200283258,
+  "sha256": "3e2ac56593099209e13c041979328749ac291d7439ec0167cd9e39ef758dbec5",
+  "notes": "The back wheel no longer shakes and bends in turns, on every bike.",
   "steps": [
    {
     "from": "90884b1c65abd36fc43757b5c4c2be8ef4d1a9372c4f9e437510694971bd2ec3",
-    "url": "updates/1.1-to-1.3.bin",
-    "size": 251094,
-    "sha256": "01e930092cd6090961abbcf6bd66fbaad62a73ba021bf00e3bb26901b9bfa5aa"
+    "url": "updates/1.1-to-1.4.bin",
+    "size": 369734,
+    "sha256": "785e0243da294f385a2b527263a5ecf33ce9955cd3b3c269a2ce4631cd05fc8b"
    },
    {
     "from": "e1b2d72ceedd0069fb8def8ae9246387c9185f1d86980e7a387513f22281cebc",
-    "url": "updates/1.2-to-1.3.bin",
-    "size": 137134,
-    "sha256": "9fce0f52c6c5ab396ae62078f1d130fb0aedb8a0b5a70b7b120814867383ea8a"
+    "url": "updates/1.2-to-1.4.bin",
+    "size": 255774,
+    "sha256": "af62cd327e52e4835b34246566d692e754f267dbc633e3841f4447ebad161b2f"
+   },
+   {
+    "from": "48fd9f9dcaede0308cb479136f2235eb4843b59360427e2e449a9716fd25b85e",
+    "url": "updates/1.3-to-1.4.bin",
+    "size": 255476,
+    "sha256": "54ec3ca55d16c1fa1c3705699a3341a639ec0b8bbaf415f4b00e7a23db019ee5"
    }
   ]
  },
