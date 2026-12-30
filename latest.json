@@ -1,39 +1,45 @@
 {
  "mod": {
-  "version": "1.6",
-  "size": 206841977,
-  "sha256": "e5fc7e8d49cc5ac422c318b2c91adff4ddf8bbe030a3ff869cb18b5711047493",
-  "notes": "New drag bike. Ultra Zee reworked with a real running chain and moving suspension. New upgrades and tuning sliders on every bike.",
+  "version": "1.7",
+  "size": 206884735,
+  "sha256": "bbb1bb37fff8aeff17dabee8122f721806f79bea09173115f4d54c971ed9b862",
+  "notes": "Drag bike tire fixed. Front wheel no longer wobbles in swerving wheelies. The throttle hand stays joined to the arm.",
   "steps": [
    {
     "from": "90884b1c65abd36fc43757b5c4c2be8ef4d1a9372c4f9e437510694971bd2ec3",
-    "url": "updates/1.1-to-1.6.bin",
-    "size": 13000868,
-    "sha256": "c245edc12f88ef047f2f54be90a09b6a05ac8b86a62213f9abb8c4d3cdfa5aea"
+    "url": "updates/1.1-to-1.7.bin",
+    "size": 13043626,
+    "sha256": "4c55d6d6babf82f6162809a343dc08dd3411f64559b85d75d1fd410cbbdabce7"
    },
    {
     "from": "e1b2d72ceedd0069fb8def8ae9246387c9185f1d86980e7a387513f22281cebc",
-    "url": "updates/1.2-to-1.6.bin",
-    "size": 12886908,
-    "sha256": "5ce1f885288de3bf7e42614548bf3101977210c6e853e7e504935cb6dafce45b"
+    "url": "updates/1.2-to-1.7.bin",
+    "size": 13022834,
+    "sha256": "6ada78af63472cb25dba81c856a8429cc5c5134da3d543d95a7ccba9b014128e"
    },
    {
     "from": "48fd9f9dcaede0308cb479136f2235eb4843b59360427e2e449a9716fd25b85e",
-    "url": "updates/1.3-to-1.6.bin",
-    "size": 12886610,
-    "sha256": "5ad6f7ee13394d3b9c9a6e4ba6bedef069c092c3b5adc3e24cbdf49ed2134cfd"
+    "url": "updates/1.3-to-1.7.bin",
+    "size": 13022536,
+    "sha256": "bde16a30574b2970865a44d12283da2c13d1441dc7c3918048b644b151eead5a"
    },
    {
     "from": "3e2ac56593099209e13c041979328749ac291d7439ec0167cd9e39ef758dbec5",
-    "url": "updates/1.4-to-1.6.bin",
-    "size": 12883089,
-    "sha256": "c9ededffbeea3b78b9a6d5c86366462be42270f6e72350522d743697adf2091f"
+    "url": "updates/1.4-to-1.7.bin",
+    "size": 13019015,
+    "sha256": "58006509373df625944c85734a71ca4913ef70295646760b3cac1dd7119bdf77"
    },
    {
     "from": "c46cc60798893d48164800f209cbbc869b840be4923f1a6d789f8811b54fcdc9",
-    "url": "updates/1.5-to-1.6.bin",
-    "size": 12883089,
-    "sha256": "0aecb555ee1f88061a06248ac0d50cda581dfcab9ebcb189675ad755370c0afc"
+    "url": "updates/1.5-to-1.7.bin",
+    "size": 13019015,
+    "sha256": "5cfcea01efdc5c6af66e4d2e87cb1ecd70e6a53f1893e192811a6beacf25e894"
+   },
+   {
+    "from": "e5fc7e8d49cc5ac422c318b2c91adff4ddf8bbe030a3ff869cb18b5711047493",
+    "url": "updates/1.6-to-1.7.bin",
+    "size": 12834692,
+    "sha256": "1f6df6f4867d21a016a49bd7bb8d39ff51463928d38f3ab5f51891e7d6c9b7fc"
    }
   ]
  },
