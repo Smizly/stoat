@@ -1,16 +1,22 @@
 {
  "mod": {
-  "version": "1.0",
-  "url": "https://github.com/Smizly/stoat/releases/download/v1.0/stoat_emoto.zip",
-  "size": 200278212,
-  "sha256": "f155bda872150ff25e520f721aa9ce558d814429e0d8db7887782bee19eb3aba",
-  "notes": ""
+  "version": "1.2",
+  "size": 200281590,
+  "sha256": "e1b2d72ceedd0069fb8def8ae9246387c9185f1d86980e7a387513f22281cebc",
+  "notes": "The rider is solid now, hits his own bike, and bleeds only when it is really bad.",
+  "steps": [
+   {
+    "from": "90884b1c65abd36fc43757b5c4c2be8ef4d1a9372c4f9e437510694971bd2ec3",
+    "url": "updates/1.1-to-1.2.bin",
+    "size": 235688,
+    "sha256": "e0292421cc4881bd4e8c65a9cd4d92ac29a69b37a8574de36529f9d340569e41"
+   }
+  ]
  },
  "launcher": {
-  "version": "1.0.0.0",
-  "url": "https://smizly.github.io/stoat/StoatLauncher.exe",
-  "size": 245248,
-  "sha256": "7db5668a52b1bc3dddddfe44394c3a36ed32c17f8104d732d8dfa454c2ee3d24",
-  "notes": ""
+  "version": "1.2.0.0",
+  "url": "StoatLauncher.exe",
+  "size": 250368,
+  "sha256": "8121f4abf15c580b00f953aabd9c7ca9ea534a722f4174177b47df92956063ad"
  }
 }
