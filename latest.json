@@ -14,9 +14,9 @@
   ]
  },
  "launcher": {
-  "version": "1.2.0.0",
+  "version": "1.2.2.0",
   "url": "StoatLauncher.exe",
   "size": 250368,
-  "sha256": "8121f4abf15c580b00f953aabd9c7ca9ea534a722f4174177b47df92956063ad"
+  "sha256": "87f812756d5cb8f379620fec55946c3d3725f0fd2d8d2fcb2836edd3c105e1da"
  }
 }
