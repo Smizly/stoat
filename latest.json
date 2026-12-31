@@ -6,6 +6,42 @@
   "notes": "Redneck Special: working gauges, much louder, flames from the stack. The rider's foot shifts gears on every gas bike. Drag parts now fit every Stark Varg.",
   "steps": [
    {
+    "from": "90884b1c65abd36fc43757b5c4c2be8ef4d1a9372c4f9e437510694971bd2ec3",
+    "url": "updates/1.1-to-1.9.bin",
+    "size": 48473229,
+    "sha256": "261ce0fb053e9d3caf948bb95b97b1608f774ceb0ff2ecddb0c06c7db6b1d827"
+   },
+   {
+    "from": "e1b2d72ceedd0069fb8def8ae9246387c9185f1d86980e7a387513f22281cebc",
+    "url": "updates/1.2-to-1.9.bin",
+    "size": 48452437,
+    "sha256": "9c7279e677cca80294113dbf77f0f5550904760b5ded01ff62c4916a1d45865d"
+   },
+   {
+    "from": "48fd9f9dcaede0308cb479136f2235eb4843b59360427e2e449a9716fd25b85e",
+    "url": "updates/1.3-to-1.9.bin",
+    "size": 48452437,
+    "sha256": "66232aaf1f943db56f8ea8b09fd5a4051113c90db4f4e275be54122cea6161f0"
+   },
+   {
+    "from": "3e2ac56593099209e13c041979328749ac291d7439ec0167cd9e39ef758dbec5",
+    "url": "updates/1.4-to-1.9.bin",
+    "size": 48448916,
+    "sha256": "fd38ab8b849dd04c688858a32d4ab52cde6306668a0ca0c6124e56472aa4c486"
+   },
+   {
+    "from": "c46cc60798893d48164800f209cbbc869b840be4923f1a6d789f8811b54fcdc9",
+    "url": "updates/1.5-to-1.9.bin",
+    "size": 48448916,
+    "sha256": "9c910d9712f55da44dc3e91a717dd62b12ba9a5061fbad1b9a28f705bc4405fe"
+   },
+   {
+    "from": "e5fc7e8d49cc5ac422c318b2c91adff4ddf8bbe030a3ff869cb18b5711047493",
+    "url": "updates/1.6-to-1.9.bin",
+    "size": 48392107,
+    "sha256": "5dac022cf3ced123c879cc815a51296191faf6514f339d8b1537c95f772cf4c0"
+   },
+   {
     "from": "bbb1bb37fff8aeff17dabee8122f721806f79bea09173115f4d54c971ed9b862",
     "url": "updates/1.7-to-1.9.bin",
     "size": 38109225,
