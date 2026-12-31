@@ -1,51 +1,21 @@
 {
  "mod": {
-  "version": "1.8",
-  "size": 238378959,
-  "sha256": "d01eb0cfefc78c44bf4d2572c051679904a1a004a9e6a7a0e99af351ffc1c180",
-  "notes": "New bike: the Redneck Special, a rusty 300 hp gas bike. The front wheel swings more freely in swerving wheelies, with a new slider for how loose it is.",
+  "version": "1.9",
+  "size": 242307825,
+  "sha256": "75b263be201ceafe7a5bda6dcecc18f336c610fea600a5895c04567e1d6cc575",
+  "notes": "Redneck Special: working gauges, much louder, flames from the stack. The rider's foot shifts gears on every gas bike. Drag parts now fit every Stark Varg.",
   "steps": [
    {
-    "from": "90884b1c65abd36fc43757b5c4c2be8ef4d1a9372c4f9e437510694971bd2ec3",
-    "url": "updates/1.1-to-1.8.bin",
-    "size": 44537850,
-    "sha256": "98d5ff50d348cf44677d19bdcb3998705474e09ca39aa4906e32e9ad23dc379a"
-   },
-   {
-    "from": "e1b2d72ceedd0069fb8def8ae9246387c9185f1d86980e7a387513f22281cebc",
-    "url": "updates/1.2-to-1.8.bin",
-    "size": 44517058,
-    "sha256": "87255db025e59fd644c92da365d4aeecfca53ba696a7029bf22d6c006bbab971"
-   },
-   {
-    "from": "48fd9f9dcaede0308cb479136f2235eb4843b59360427e2e449a9716fd25b85e",
-    "url": "updates/1.3-to-1.8.bin",
-    "size": 44516760,
-    "sha256": "45451cef99952099e5afc2ad5658bbb292a2d5f843513c236fe706601623346b"
-   },
-   {
-    "from": "3e2ac56593099209e13c041979328749ac291d7439ec0167cd9e39ef758dbec5",
-    "url": "updates/1.4-to-1.8.bin",
-    "size": 44513239,
-    "sha256": "021c3e2baf52f23d3dd746c66bb1f6326a9f57d15a03d3656920cb5114a5d4eb"
-   },
-   {
-    "from": "c46cc60798893d48164800f209cbbc869b840be4923f1a6d789f8811b54fcdc9",
-    "url": "updates/1.5-to-1.8.bin",
-    "size": 44513239,
-    "sha256": "22b51c4a0463c89ae8a3a290071f478b135469d68f409e57389d174da9388daa"
-   },
-   {
-    "from": "e5fc7e8d49cc5ac422c318b2c91adff4ddf8bbe030a3ff869cb18b5711047493",
-    "url": "updates/1.6-to-1.8.bin",
-    "size": 44423387,
-    "sha256": "d30b7b8f708a515c79787e24de61130bd0d36f6afdba9ac738eafa2b8c945d6a"
-   },
-   {
     "from": "bbb1bb37fff8aeff17dabee8122f721806f79bea09173115f4d54c971ed9b862",
-    "url": "updates/1.7-to-1.8.bin",
-    "size": 31736345,
-    "sha256": "c06745f8155742be38e668e9bc6b050245d8b7ad00a6f378597a7a29545c198e"
+    "url": "updates/1.7-to-1.9.bin",
+    "size": 38109225,
+    "sha256": "9c4f645a707f60bf3a28560b28d72c1b117b716f0005173ff9bc657131133d0e"
+   },
+   {
+    "from": "d01eb0cfefc78c44bf4d2572c051679904a1a004a9e6a7a0e99af351ffc1c180",
+    "url": "updates/1.8-to-1.9.bin",
+    "size": 22267427,
+    "sha256": "50037ffb47805d0a1206a5a7808371dc2ef66979f7febd98a4a2322389664cb6"
    }
   ]
  },
