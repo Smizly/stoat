@@ -3,7 +3,7 @@
   "version": "2.2",
   "size": 345779865,
   "sha256": "c974d80012cd98852368d9022c4bea17d72c9baf9fa13b5d91f8018400c9e696",
-  "notes": "Two new kinds of bike. Stoat Razzo GP: a 285 hp V4 road race bike in three versions. Stoat Bruiser: a big V-twin cruiser, a bobber and a bagger with a fairing and hard bags. Both have their own sounds, parts and riding gear. Fixed the red blob that sometimes showed in first person.",
+  "notes": "New: the Stoat Razzo GP race bike (285 hp) and the Stoat Bruiser V-twin as a cruiser, bobber or bagger. Fixed the red blob in first person.",
   "steps": [
    {
     "from": "dc322b6cdf52e49eb86eaca8b82050905d4e7a536ffd48ca9706d94be3e2d7a1",
