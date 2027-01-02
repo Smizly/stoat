@@ -1,27 +1,21 @@
 {
  "mod": {
-  "version": "2.1",
-  "size": 302847913,
-  "sha256": "7b8acbc10e4503056c8fb8f60a8a948fae0ce6f8f08a0bab99dfc6b16e9fb091",
-  "notes": "Custom Shop: swap forks, wheels, tires, lights, bars and much more on every bike, with about 370 options that all interchange. Tricks and sit/stand buttons now work. Sit/stand moved to the parts menu. Holding RB now only works the bike's buttons. Fixed loose and floating parts on several bikes.",
+  "version": "2.2",
+  "size": 345779865,
+  "sha256": "c974d80012cd98852368d9022c4bea17d72c9baf9fa13b5d91f8018400c9e696",
+  "notes": "Two new kinds of bike. Stoat Razzo GP: a 285 hp V4 road race bike in three versions. Stoat Bruiser: a big V-twin cruiser, a bobber and a bagger with a fairing and hard bags. Both have their own sounds, parts and riding gear. Fixed the red blob that sometimes showed in first person.",
   "steps": [
    {
-    "from": "d01eb0cfefc78c44bf4d2572c051679904a1a004a9e6a7a0e99af351ffc1c180",
-    "url": "updates/1.8-to-2.1.bin",
-    "size": 96497660,
-    "sha256": "d4509f0a53d3a7e56568d8ff67200fb0dea7778fb57fe56b30f14708fe17a4c5"
-   },
-   {
-    "from": "75b263be201ceafe7a5bda6dcecc18f336c610fea600a5895c04567e1d6cc575",
-    "url": "updates/1.9-to-2.1.bin",
-    "size": 74475311,
-    "sha256": "ad1cc0b9d54adf0c80314fa6adbac9905db9b3db0a434c98128799e77e458dfa"
-   },
-   {
     "from": "dc322b6cdf52e49eb86eaca8b82050905d4e7a536ffd48ca9706d94be3e2d7a1",
-    "url": "updates/2.0-to-2.1.bin",
-    "size": 52947045,
-    "sha256": "5c1f194747a10bb2c794d2d1170e86e28bc0c8cd331b2466d1b37c02cad7695f"
+    "url": "updates/2.0-to-2.2.bin",
+    "size": 95904305,
+    "sha256": "c1d52e2b07b479ebf4c5eb65d4967b4544104257f6f8c143513c419082db68fa"
+   },
+   {
+    "from": "7b8acbc10e4503056c8fb8f60a8a948fae0ce6f8f08a0bab99dfc6b16e9fb091",
+    "url": "updates/2.1-to-2.2.bin",
+    "size": 43100121,
+    "sha256": "eb330b307d356d0748c0ab18b49661a2ec3ae60b0e9c60c969447bfcfd937ce5"
    }
   ]
  },
